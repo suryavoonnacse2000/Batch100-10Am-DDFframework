@@ -1,0 +1,24 @@
+url = http://127.0.0.1/orangehrm-2.5.0.2/login.php
+un = selenium
+pwd = surya
+
+xun = //input[@type = 'text']
+xpwd = //input[@type = 'password']
+xsub = //input[@type = 'Submit']
+
+xpim = //li[@id = 'pim']
+XADD = //span[text()='Add Employee']
+XFRAME = //iframe [@name='rightMenu']
+XID = //input[@id='txtEmployeeId']
+id = 1234753
+XLAST = //input[@id='txtEmpLastName']
+LT = star
+XFIRST = //input[@id='txtEmpFirstName']
+FT = eat
+XMID = //input[@id='txtEmpMiddleName']
+MN = five
+XNICK = //input[@id='txtEmpNickName']
+NN = do nothing
+XPHOTO = //input[@id='photofile']
+XSAVE = //input[@id='btnEdit']
+XBACK= //input[@value='Back']
